@@ -38,7 +38,7 @@
 				</li>
 
 				<li class="nav-item">
-					<a class="nav-link" href="https://telusko.com/">Contact</a>
+					<a class="nav-link" href="https://github.com/jonnes14">Contact</a>
 				</li>
 			</ul>
 		</div>
