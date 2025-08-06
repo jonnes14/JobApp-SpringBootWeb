@@ -4,8 +4,11 @@ import com.jonnes.JobApp.model.JobPost;
 import com.jonnes.JobApp.service.JobService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
+
+import java.util.List;
 
 @Controller
 public class JobController {
@@ -15,11 +18,6 @@ public class JobController {
     @GetMapping({"/", "home"})
     public String home() {
         return "home";
-    }
-
-    @GetMapping("/viewalljobs")
-    public String viewAlljobs() {
-        return "viewalljobs";
     }
 
     @GetMapping("/addjob")
@@ -32,6 +30,13 @@ public class JobController {
     public String handleForm(JobPost job) {
         service.addjob(job);
         return "success";
+    }
+
+    @GetMapping("/viewalljobs")
+    public String viewalljobs(Model model){
+        List<JobPost> jobs= service.getAlljobs();
+        model.addAttribute("jobs",jobs);
+        return "viewalljobs";
     }
 }
 
