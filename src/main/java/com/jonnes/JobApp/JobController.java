@@ -34,8 +34,8 @@ public class JobController {
 
     @GetMapping("/viewalljobs")
     public String viewalljobs(Model model){
-        List<JobPost> jobs= service.getAlljobs();
-        model.addAttribute("jobs",jobs);
+        List<JobPost> jobPosts= service.getAlljobs();
+        model.addAttribute("jobs",jobPosts);
         return "viewalljobs";
     }
 }

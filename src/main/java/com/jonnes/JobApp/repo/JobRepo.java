@@ -22,7 +22,6 @@ public class JobRepo {
 
     public void addjob(JobPost job){
         jobs.add(job);
-
     }
 
     public List<JobPost> getAlljobs() {

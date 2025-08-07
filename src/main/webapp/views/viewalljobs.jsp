@@ -44,7 +44,7 @@
     <h2 class="mb-4 text-center font-weight-bold">Job Post List</h2>
 
     <div class="row row-cols-2">
-        <c:forEach var="jobPost" items="${jobPosts}">
+        <c:forEach var="jobPost" items="${jobs}">
 
             <div class="col mb-4">
                 <div class="card border-dark bg-dark text-white">
